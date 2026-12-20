@@ -5,21 +5,21 @@
 class KubectlSwitch < Formula
   desc "A simple tool to switch between Kubernetes contexts."
   homepage "https://github.com/mirceanton/kubectl-switch"
-  version "2.4.44"
+  version "2.4.45"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mirceanton/kubectl-switch/releases/download/v2.4.44/kubectl-switch_darwin_amd64.tar.gz"
-      sha256 "7654ea37aede9c949b0944806e9859533581391d0568990fedb08062b66e1839"
+      url "https://github.com/mirceanton/kubectl-switch/releases/download/v2.4.45/kubectl-switch_darwin_amd64.tar.gz"
+      sha256 "6cb2e65513da789c17cc6bc14d753a6e693b9aec360af182c925df7b4f29be2f"
 
       define_method(:install) do
         bin.install "kubectl-switch"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mirceanton/kubectl-switch/releases/download/v2.4.44/kubectl-switch_darwin_arm64.tar.gz"
-      sha256 "3d902194912f70c37e657e652934b6c9f7a3f582d52c901da54d9821eee13ab1"
+      url "https://github.com/mirceanton/kubectl-switch/releases/download/v2.4.45/kubectl-switch_darwin_arm64.tar.gz"
+      sha256 "0cd4263e95ebc76f643c485e90a5440a976749987daaaf598533245e7cd7f9de"
 
       define_method(:install) do
         bin.install "kubectl-switch"
@@ -29,15 +29,15 @@ class KubectlSwitch < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mirceanton/kubectl-switch/releases/download/v2.4.44/kubectl-switch_linux_amd64.tar.gz"
-      sha256 "33919ff7ba091bcd6aad2e55bcaf5fae28d1aef227b46e0e00c9d1d10454696a"
+      url "https://github.com/mirceanton/kubectl-switch/releases/download/v2.4.45/kubectl-switch_linux_amd64.tar.gz"
+      sha256 "35ae5a789b72cbc06289c742ac6f035815e531de673027ef44ee1dab60409680"
       define_method(:install) do
         bin.install "kubectl-switch"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mirceanton/kubectl-switch/releases/download/v2.4.44/kubectl-switch_linux_arm64.tar.gz"
-      sha256 "de62a5e177cc097072e09ebf58eeb7d9c7c6f32d5e5e337d3df187f9f8e7cfc6"
+      url "https://github.com/mirceanton/kubectl-switch/releases/download/v2.4.45/kubectl-switch_linux_arm64.tar.gz"
+      sha256 "515368a0f08328c0c3ea2abee7e08c0706aa3ea11b856be0292b49b9aeac2374"
       define_method(:install) do
         bin.install "kubectl-switch"
       end
