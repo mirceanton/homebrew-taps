@@ -5,21 +5,21 @@
 class Talswitcher < Formula
   desc "A simple tool to help manage multiple talosconfig files."
   homepage "https://github.com/mirceanton/talswitcher"
-  version "2.2.47"
+  version "2.2.48"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mirceanton/talswitcher/releases/download/v2.2.47/talswitcher_darwin_amd64.tar.gz"
-      sha256 "ba2cdd481190a1f89183d7d4c86b3c64357994e5715bdd6f23a2d3a619f8ef74"
+      url "https://github.com/mirceanton/talswitcher/releases/download/v2.2.48/talswitcher_darwin_amd64.tar.gz"
+      sha256 "c5c5fe7d7da2cf7e9c06e68c2c4016ddb4b433e8dbe452a5a1ebac70cd666be6"
 
       define_method(:install) do
         bin.install "talswitcher"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mirceanton/talswitcher/releases/download/v2.2.47/talswitcher_darwin_arm64.tar.gz"
-      sha256 "dee71c01f2b3ecbe14f96a72372c5fe6c3243ae894e2383bd51b32fbf5f9a8a2"
+      url "https://github.com/mirceanton/talswitcher/releases/download/v2.2.48/talswitcher_darwin_arm64.tar.gz"
+      sha256 "288c10b0ed97b9e1ddb1a68e0be22551109986909d377174c47545a80a08f413"
 
       define_method(:install) do
         bin.install "talswitcher"
@@ -29,15 +29,15 @@ class Talswitcher < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mirceanton/talswitcher/releases/download/v2.2.47/talswitcher_linux_amd64.tar.gz"
-      sha256 "49073b716eb39583cfb73e9200f7353d612f66205e38a85863169548f64a2280"
+      url "https://github.com/mirceanton/talswitcher/releases/download/v2.2.48/talswitcher_linux_amd64.tar.gz"
+      sha256 "830ab8f627d3cc75177ffcbc0352e224afe54271517093992efe270d2016af9e"
       define_method(:install) do
         bin.install "talswitcher"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mirceanton/talswitcher/releases/download/v2.2.47/talswitcher_linux_arm64.tar.gz"
-      sha256 "091dc5524d6d79365ea6f25a37ea5e7a8a5340206bc6dff172bd991a38228366"
+      url "https://github.com/mirceanton/talswitcher/releases/download/v2.2.48/talswitcher_linux_arm64.tar.gz"
+      sha256 "04b0f4cd0c412e061f6c200e936a08f5140ba520fd5f053d4f793544dec90bef"
       define_method(:install) do
         bin.install "talswitcher"
       end
