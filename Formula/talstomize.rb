@@ -5,21 +5,21 @@
 class Talstomize < Formula
   desc "Like kustomize, but for Talos!"
   homepage "https://github.com/mirceanton/talstomize"
-  version "1.0.7"
+  version "1.0.8"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mirceanton/talstomize/releases/download/v1.0.7/talstomize_darwin_amd64.tar.gz"
-      sha256 "31623ad607fc594a0347cf5756aacee427e3be674dc0e2bc4baeeaf7142d3d81"
+      url "https://github.com/mirceanton/talstomize/releases/download/v1.0.8/talstomize_darwin_amd64.tar.gz"
+      sha256 "e5a24f09e2112239f3040688be94ae73ab9e8f230acd93ec131448fb2bf8d4e0"
 
       define_method(:install) do
         bin.install "talstomize"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mirceanton/talstomize/releases/download/v1.0.7/talstomize_darwin_arm64.tar.gz"
-      sha256 "0119a20c2d7e746310fe5530a91248f5197fa089dfbf98d20f7176dca202f976"
+      url "https://github.com/mirceanton/talstomize/releases/download/v1.0.8/talstomize_darwin_arm64.tar.gz"
+      sha256 "465d6f2a21e7253c4fe60a4f6aa471ed96cf1e05c49ecc760ae44f7ad9d28ff3"
 
       define_method(:install) do
         bin.install "talstomize"
@@ -29,15 +29,15 @@ class Talstomize < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mirceanton/talstomize/releases/download/v1.0.7/talstomize_linux_amd64.tar.gz"
-      sha256 "477fdc4e45fda2f43bcbf016283e68ea410030d1c9825e89f0a1e5d059341f7c"
+      url "https://github.com/mirceanton/talstomize/releases/download/v1.0.8/talstomize_linux_amd64.tar.gz"
+      sha256 "34ce149fa0953a534ea61c4c8a7ff63f7318a7f7fb5b6f3bf9606a9d53a97f9f"
       define_method(:install) do
         bin.install "talstomize"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mirceanton/talstomize/releases/download/v1.0.7/talstomize_linux_arm64.tar.gz"
-      sha256 "02a3bf9c6144154eef1c37ca4b0f0d548b37efca17fc4a220defedea918ac2c2"
+      url "https://github.com/mirceanton/talstomize/releases/download/v1.0.8/talstomize_linux_arm64.tar.gz"
+      sha256 "b21d8333c016fda440a08e7bf0e64b516519d25835ffee4135ca9799a2863e34"
       define_method(:install) do
         bin.install "talstomize"
       end
